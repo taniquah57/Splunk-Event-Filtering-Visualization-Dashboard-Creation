@@ -1,4 +1,4 @@
-# Splunk Event Filtering, Visualization & Dashboard Creation
+# Splunk Event Filtering & Dashboard Creation
 
 ## Project Overview
 
